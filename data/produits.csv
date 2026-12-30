@@ -1,0 +1,52 @@
+﻿id_produit;nom_produit;categorie;prix_vente;cout_achat
+P001;Riz brisé 1 kg;Épicerie;450;390
+P002;Riz parfumé 5 kg;Épicerie;3200;2800
+P003;Riz brisé sac 50 kg;Épicerie;20500;19200
+P004;Sucre en poudre 1 kg;épicerie;650;590
+P005;Sucre en morceaux 1 kg;Épicerie;800;710
+P006;Huile végétale 1 L;Épicerie;1300;1160
+P007;Huile végétale 5 L;Épicerie;6200;5650
+P008;Pâtes 500 g;Épicerie;400;320
+P009;Couscous de mil 500 g;Épicerie ;500;380
+P010;Concentré de tomate 400 g;Épicerie;700;590
+P011;Bouillon cube (paquet);Épicerie;500;400
+P012;Moutarde 350 g;Épicerie;850;680
+P013;Mayonnaise 500 ml;Épicerie;1400;1150
+P014;Sel 1 kg;Épicerie;200;130
+P015;Farine de blé 1 kg;Épicerie;550;470
+P016;Oignon 1 kg;Produits frais;500;380
+P017;Pomme de terre 1 kg;Produits frais;550;430
+P018;Carotte 1 kg;Produits frais;600;440
+P019;Oeufs (plateau de 30);Produits frais;3000;2650
+P020;Pain;Produits frais;175;150
+P021;Dattes 500 g;Produits frais;1200;900
+P022;Lait en poudre 400 g;Produits laitiers;2200;1950
+P023;Lait en poudre sachet;Produits laitiers;150;115
+P024;Lait caillé 500 ml;Produits laitiers;600;460
+P025;Fromage fondu (boîte);Produits laitiers;900;740
+P026;Beurre 250 g;Produits laitiers;1100;930
+P027;Eau minérale 1,5 L;Boissons;400;290
+P028;Eau minérale 10 L;BOISSONS;1100;850
+P029;Jus de bissap 1 L;Boissons;1000;650
+P030;Jus de fruits 1 L;Boissons;1100;850
+P031;Soda 1,5 L;Boissons;900;720
+P032;Café moulu 250 g;Boissons;1100;850
+P033;Café soluble (sachet);Boissons;100;70
+P034;Thé vert 250 g;Boissons;900;680
+P035;Savon de ménage;Hygiène et entretien;350;260
+P036;Savon de toilette;Hygiène et entretien;400;290
+P037;Lessive en poudre 1 kg;Hygiene et entretien;1300;1050
+P038;Eau de javel 1 L;Hygiène et entretien;500;350
+P039;Dentifrice;Hygiène et entretien;800;580
+P040;Papier hygiénique (x4);Hygiène et entretien;1000;760
+P041;Couches bébé (paquet);Hygiène et entretien;4500;3950
+P042;Shampoing 400 ml;Hygiène et entretien;1800;1350
+P043;Bougies (paquet);Maison;500;350
+P044;Allumettes (lot);Maison;250;160
+P045;Piles (x4);Maison;800;500
+P046;Ampoule LED;Maison;1200;750
+P047;Cahier 200 pages;Maison;600;420
+P048;Biscuits (paquet);Snacks;200;140
+P049;Chips (sachet);Snacks;300;210
+P050;Bonbons (sachet);Snacks;500;340
+P018;Carotte 1 kg;Produits frais;600;440
