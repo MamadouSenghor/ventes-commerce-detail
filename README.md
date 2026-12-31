@@ -1,6 +1,6 @@
 # Ventes d'un commerce de détail
 
-Tableaux de bord Power BI sur 9 mois de ventes d'un magasin familial au Sénégal.
+Tableaux de bord Power BI sur 9 mois de ventes simulées, inspirées d'un magasin au Sénégal
 
 > Projet réalisé sur un jeu de données simulé, inspiré d'un commerce de détail au Sénégal.
 
